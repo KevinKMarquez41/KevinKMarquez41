@@ -1,16 +1,18 @@
-## Hi there 👋
+# Yo, I'm KevinKMarquez41
 
-<!--
-**KevinKMarquez41/KevinKMarquez41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · Spanish, Ukrainian & a bit of Czech
 
-Here are some ideas to get you started:
+I'm a frontend developer. One more refactor. Writing from South Africa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🌱 Learning Bulgarian and Lithuanian
+- 💬 Ask me about side projects
+
+## Daily drivers
+
+- Rust & WebAssembly, JavaScript & Node.js, Haskell, TypeScript, React & Node.js, Kotlin & Android, Go, Java
+
+## Off the clock
+
+- ⚡ My first program was a calculator in BASIC.
